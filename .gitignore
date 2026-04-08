@@ -1,0 +1,35 @@
+# Environment
+.env
+.env.*
+
+# Editor / IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+.playwright-mcp/
+.playwright-cli/
+
+# Terraform
+terraform/modules/**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars.json
+terraform.tfvars
+.terraform.tfstate.lock.info
+.terraformrc
+terraform.rc

@@ -1,0 +1,6 @@
+download-external-modules: false
+external-modules-download-path: .external_modules
+framework: terraform
+skip-check:
+  - CKV_TF_1 # https://github.com/bridgecrewio/checkov/issues/5286
+  - CKV_TF_2
